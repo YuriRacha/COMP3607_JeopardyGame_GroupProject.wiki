@@ -1,1 +1,19 @@
-Welcome to the COMP3607_JeopardyGame_GroupProject wiki!
+Welcome to the COMP3607_JeopardyGame_Group_8_Project wiki!
+
+# Jeopardy Game – Quick Start
+Compile:
+> mvn -q clean compile
+
+Run:
+> mvn -q exec:java -Dexec.mainClass="uwi.comp3607.jeopardy.App"
+
+Run Tests:
+> mvn -q test
+
+Generate JavaDoc:
+> mvn -q javadoc:javadoc
+
+
+JavaDoc output will be in:
+
+> target/reports/apidocs/index.html

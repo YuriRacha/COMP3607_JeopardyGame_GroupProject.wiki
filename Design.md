@@ -1,4 +1,4 @@
-## Design Patterns Used
+# Design Patterns Used
 ### **1. Strategy Pattern — File Parsing**
 
 > The system supports multiple question file formats: CSV, JSON, and XML.
@@ -46,3 +46,54 @@
 
 > **Justification:**
 > Game logic does not need to know how logging is done. New observers (database logger, console logger, etc.) can be added easily.
+
+# SOLID Principle Application
+
+###  Single Responsibility
+
+> Each class has only one purpose:
+
+> * GameEngine → enforces gameplay rules
+
+> * GameState → stores player & board state
+
+> * FileParser → only parses files
+
+> * CsvEventLogger → only logs events
+
+###  Open/Closed
+
+> Adding new:
+
+> * file formats
+
+> * logging behaviours
+
+> * report types
+
+> …requires new classes, not changes to existing classes.
+
+###  Liskov Substitution
+
+> Any FileParser implementation can be used wherever a parser is expected.
+
+###  Interface Segregation
+
+> Small, focused interfaces:
+
+> * FileParser
+
+> * GameEventListener
+
+> No class is forced to implement unused methods.
+
+###  Dependency Inversion
+
+> GameEngine and App depend on:
+
+> * FileParser (interface)
+
+> * GameEventListener (interface)
+
+> Not concrete implementations.
+> This makes the system modular and testable.

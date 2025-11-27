@@ -4,3 +4,5 @@
 # 📺 Project Reflection Video
 [Watch on Youtube](https://youtu.be/8d62gKOi3Jw)
 
+# 📺 JavaDoc Generation Video
+[Watch on Youtube](https://youtu.be/Psl0jqhavRA)
